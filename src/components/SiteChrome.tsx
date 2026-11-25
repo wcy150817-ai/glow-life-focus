@@ -51,10 +51,10 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
 
           <div className="flex items-center gap-3">
             <Link
-              href="/reviews/daily-skincare-ingredient-checker"
+              href="/#all-guides"
               className="hidden sm:inline-flex items-center px-3.5 py-2 rounded-xl bg-teal-50 border border-teal-200 text-teal-800 text-xs font-bold hover:bg-teal-100 transition"
             >
-              Interactive Tools &rarr;
+              22 Guides &amp; Tools &rarr;
             </Link>
             <button
               type="button"
