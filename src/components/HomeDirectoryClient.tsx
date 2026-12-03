@@ -144,11 +144,27 @@ export const ALL_GUIDES: GuideEntry[] = [
     merchantLabel: "View Farmhaven Magnesium",
   },
 
-  // 2. Sleep & Bedding (4)
+  // 2. Sleep & Bedding (5)
+  {
+    slug: "sleep-cycle-calculator-by-age",
+    category: "sleep-bedding",
+    sectionAnchor: "sleep-wellness",
+    accentClass: "card-accent-sleep",
+    badge: "Sleep Timing & REM",
+    badgeBg: "bg-sky-50 text-sky-700 border-sky-200",
+    ribbon: "AASM / NSF · 90-MIN CYCLES",
+    iconKey: "sparkles",
+    iconColor: "text-teal-600",
+    title: "Sleep Cycle Calculator by Age: Optimal Bedtime, Wake-Up & Caffeine Cutoff",
+    summary:
+      "Calculate your exact age-calibrated bedtimes and wake-up alarms across 90-minute REM cycles, adjustable fall-asleep latency, and 5.5-hour caffeine half-life cutoff.",
+    specs: ["Age-calibrated AASM/NSF hours (6–65+)", "Custom fall-asleep latency (5–45 min)", "5.5h caffeine cutoff & wind-down timeline"],
+    merchantHref: "https://pboost.me/NdqkfwF4",
+    merchantLabel: "Explore YNM Cooling Blankets",
+  },
   {
     slug: "hybrid-vs-memory-foam-mattress-guide",
     category: "sleep-bedding",
-    sectionAnchor: "sleep-wellness",
     accentClass: "card-accent-sleep",
     badge: "Sleep & Ergonomics",
     badgeBg: "bg-indigo-50 text-indigo-700 border-indigo-200",

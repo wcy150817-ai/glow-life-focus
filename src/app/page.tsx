@@ -13,7 +13,7 @@ import { HomeDirectoryClient } from "@/components/HomeDirectoryClient";
 export const metadata: Metadata = {
   title: "Consumer Buying Guides & 5-Year TCO Calculators (2026)",
   description:
-    "Explore 22 interactive consumer buying guides & calculators across skincare pH, HEPA CADR, NSF water filters, sleep ergonomics, UPF 50+, GaN 100Wh, and more.",
+    "Explore 23 interactive consumer buying guides & calculators across sleep cycles by age, skincare pH, HEPA CADR, NSF water filters, UPF 50+, GaN 100Wh, and more.",
   alternates: {
     canonical: "https://www.glowlifefocus.com",
   },
@@ -64,7 +64,7 @@ export default function HomePage() {
         <div className="hero-dots p-7 sm:p-12 lg:p-14 space-y-8">
           <div className="inline-flex items-center gap-2 bg-teal-400/15 border border-teal-300/30 text-teal-200 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
             <Sparkles className="w-3.5 h-3.5" />
-            Specification-First Consumer Research &amp; 22 Interactive Calculators
+            Specification-First Consumer Research &amp; 23 Interactive Calculators
           </div>
 
           <div className="space-y-4 max-w-3xl">
@@ -100,7 +100,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 pt-6 border-t border-white/15">
             <div className="bg-white/5 rounded-2xl p-4 border border-white/10">
-              <p className="text-2xl font-black text-teal-300">22</p>
+              <p className="text-2xl font-black text-teal-300">23</p>
               <p className="text-xs text-slate-300 mt-0.5">Deep Guides &amp; Interactive Tools</p>
             </div>
             <div className="bg-white/5 rounded-2xl p-4 border border-white/10">

@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/reviews/kdf-55-vs-vitamin-c-shower-filter-hard-water-guide",
     "/reviews/tens-ems-neck-massager-vs-percussion-gun-guide",
     "/reviews/magnesium-glycinate-vs-citrate-elemental-dose-calculator",
+    "/reviews/sleep-cycle-calculator-by-age",
     "/reviews/hybrid-vs-memory-foam-mattress-guide",
     "/reviews/percale-vs-sateen-vs-bamboo-sheets-guide",
     "/reviews/weighted-blanket-weight-chart-cooling-guide",
