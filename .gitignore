@@ -44,3 +44,4 @@ next-env.d.ts
 *.json.key
 gsc*.json
 *credential*.json
+*.baiduyun.uploading.cfg
